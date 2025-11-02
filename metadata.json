@@ -1,0 +1,5 @@
+{
+  "name": "Option Chain Signal AI",
+  "description": "An AI-powered application that analyzes ATM's option chain and greeks data to generate trading signals, confidence levels, and reasoning using Gemini.",
+  "requestFramePermissions": []
+}
